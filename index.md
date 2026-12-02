@@ -273,7 +273,6 @@
 
 				</div>
 
-				<!--<a href="staticfiles/download.pdf" class=" btn-boch btn-center">Resume .pdf</a>-->
 
 			</div>
 
